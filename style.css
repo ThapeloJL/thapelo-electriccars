@@ -1,0 +1,178 @@
+@import url('https://fonts.googleapis.com/css2?family=Open+Sans:ital,wght@0,300..800;1,300..800&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap');
+*{
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+    font-family:  'Open Sans', sans-serif;
+    font-size: 26px;
+}
+.banner-wrap{
+    background-image: url("https://digitalassets.tesla.com/tesla-contents/image/upload/f_auto,q_auto/Model-Y-Promo-Desktop-US-Snow.jpg");
+    background-size: cover;
+    position: relative;
+    background-repeat: no-repeat;
+    height: 100vh;
+    width:100vw;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    align-items: center;
+}
+#navbar{
+    position: absolute;
+    display: flex;
+    justify-content: space-between;
+    padding:20px 40px;
+    align-items: center;
+    color: white;
+    left: 0;
+    width: 100%;
+}
+.left-menu{
+    margin: 0;
+    font-size: 18px;
+    font-weight: 500;
+}
+.nav-item{
+    padding: 5px 15px;
+    font-size: 14px;
+    font-weight: 500;
+    border-radius: 9999px;
+}
+.nav-item:hover{
+    background-color: antiquewhite;
+    cursor: pointer;
+}
+.middle-menu{
+    display: flex;
+    gap:20px;
+}
+.right-menu{
+    display: flex;
+    gap:20px;
+}
+.menu-btn{
+    padding: 5px 15px;
+    cursor: pointer;
+    font-size: 18px;
+    font-weight: 500;
+    margin-top: 10px;
+    margin-bottom: 15px;
+    border:none;
+    border-radius:9999px;
+    background-color: transparent;
+}
+
+main{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    height: 100vh;
+    padding: 60px;
+}
+h2{
+    font-size: 56px;
+    font-weight: 500;
+    color: antiquewhite;
+}
+p{
+    font-size: 16px;
+    font-weight: 400;
+    margin-top: 4px;
+}
+.btns{
+    margin-top: 10px;
+    margin-bottom: 15px;
+}
+
+.btn-dark{
+    align-items: center;
+    background-color: rgb(62,106,255);
+    height: 40px;
+    color: rgb(255,255,255);
+    cursor: pointer;
+    border-radius: 8px;
+    font-size: 14px;
+    width: 160px;
+    color-scheme: dark;
+    justify-content: center;
+}
+.btn-dark:hover{
+    background-color: #aaaaaa;
+    cursor: pointer;
+}
+.btn-light{
+    font-size: 14px;
+    align-items: center;
+    background-color: rgb(238,238,238);
+    height: 40px;
+    color: rgb(57,60,65);
+    cursor: pointer;
+    border-radius: 8px;
+    width: 160px;
+    color-scheme: light;
+}
+.btn-light:hover{
+    background-color: #aaaaaa;
+    cursor: pointer;
+}
+#model-sections{
+    padding: 60px 20px;
+    background-color: #ffff;
+    text-align: center;
+}
+.model-sections h2{
+    text-align: center;
+    color: black;
+    margin-bottom: 10px;
+}
+.models{
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    margin: 0 auto;
+}
+.model{
+    width: 220px;
+    padding: 20px;
+    border-radius: 12px;
+    background-color: white;
+    text-align: center;
+}
+.model h3{
+    font-size: 18px;
+}
+.model img{
+    width: 75%;
+    object-fit: contain;
+    margin-bottom: 15px;
+}
+#main-footer{
+    display: flex;
+    justify-content: center;
+    position: relative;
+    bottom: 0;
+    width: 100%;
+    background-color:black;
+    padding: 16px;
+    color: antiquewhite;
+    text-align: center;
+}
+
+.links a {
+    color: white;
+    text-decoration: none;
+    font-size: 12px;
+    font-weight: 400;
+    transition: color 0.15s ease;
+    align-items: center;
+    justify-content: space-between;
+    margin-bottom: 20;
+}
+
+.links a:hover {
+    cursor: pointer;
+    color: blue;
+}
